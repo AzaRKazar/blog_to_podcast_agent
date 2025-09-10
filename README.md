@@ -66,6 +66,7 @@ source .venv/bin/activate
 ```bash
 
 pip install -r requirements.txt
+```
 
 4\. **Install Ollama**
 
@@ -78,24 +79,23 @@ Pull a summarization model (recommended llama3.1:8b):
 ollama pull llama3.1:8b
 ```
 
-2\.**▶️ Running the App**
+## ▶️ Running the App
+
+- Start the Streamlit app:
 
 ```bash
-Start the Streamlit app:
-
 streamlit run app.py
 ```
 
+- In the app interface:
 
-## In the app interface:
+- Enter your Firecrawl and ElevenLabs API keys in the sidebar.
 
-Enter your Firecrawl and ElevenLabs API keys in the sidebar.
+- Input the blog URL you want to convert.
 
-Input the blog URL you want to convert.
+- Click "🎙️ Generate Podcast".
 
-Click "🎙️ Generate Podcast".
-
-Listen to the generated podcast directly in the app, or download it as a .wav file.
+- Listen to the generated podcast directly in the app, or download it as a .wav file.
 
 ## 📝 Example Workflow:
 
