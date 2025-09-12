@@ -6,6 +6,13 @@ This agent scrapes blog content, summarizes it locally using **Ollama**, and gen
 
 Users simply input a blog URL, and the app will generate a podcast episode based on the blog.
 
+
+**Output (AI-generated Report):**
+
+<p align="center">
+  <img src="image.png" alt="AI Diagnostic Output" width="600"/>
+</p>
+
 ---
 
 ## ✨ Features
@@ -31,8 +38,6 @@ Users simply input a blog URL, and the app will generate a podcast episode based
 - **ElevenLabs API Key** → [Get it here](https://elevenlabs.io/)
 
 - **Firecrawl API Key** → [Get it here](https://firecrawl.dev/)
-
-*(No OpenAI key required --- summarization is handled locally by Ollama.)*
 
 ---
 
