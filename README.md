@@ -1,5 +1,5 @@
 # Blog to Podcast Agent
-
+![App screenshot](demo.png)
 Turn any blog post into a narrated podcast episode. Paste a URL, watch it
 get scraped, summarized by a local LLM, and converted to speech — live,
 end to end, in the browser.
