@@ -1,0 +1,13 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+sqlalchemy==2.0.36
+pydantic==2.10.6
+pydantic-settings==2.6.0
+python-dotenv==1.0.1
+websockets==13.1
+
+# Agent / pipeline dependencies (from the original project)
+agno==1.0.6
+ollama==0.4.4
+elevenlabs==1.12.1
+firecrawl-py==1.8.0

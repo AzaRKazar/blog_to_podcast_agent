@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  /* Manuscript / broadcast palette */
+  --paper: #F7F4ED;
+  --ink: #1C1B1A;
+  --signal: #D6452C;
+  --ribbon: #2B5950;
+  --line: #D8D2C4;
+  --muted: #8A8478;
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-signal: var(--signal);
+  --color-ribbon: var(--ribbon);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "Courier New", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+@keyframes waveform-bounce {
+  0%, 100% {
+    transform: scaleY(0.4);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-waveform {
+  transform-origin: bottom;
+  animation: waveform-bounce 0.9s ease-in-out infinite;
+}

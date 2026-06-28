@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+audio_generations/*.wav
+!audio_generations/.gitkeep
+.DS_Store
